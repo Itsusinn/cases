@@ -1,0 +1,13 @@
+[package]
+name = "cases"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+quinn = { branch = "main", git = "https://github.com/Tipuch/quinn.git" }
+quinn-proto = { branch = "main", git = "https://github.com/Tipuch/quinn.git" }
+rand = "0.9"
+tokio = { version = "1", features = ["full"] }
+anyhow = "1"
+rcgen = "0.14"
+rustls = { version = "0.23", default-features = false, features = ["ring"] }
